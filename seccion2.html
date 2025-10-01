@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="MidJourney: qué es, características, usos y enlaces. Página compacta con Bootstrap 5." />
+  <title>MidJourney</title>
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    :root { --accent:#0df; }
+    .brand-accent{ color:var(--accent); }
+    .hero{ background: linear-gradient(180deg,#0a0f1e,#12192c); color:#eaf2ff; }
+    .hover-rise{ transition: transform .2s, box-shadow .2s; }
+    .hover-rise:hover{ transform: translateY(-2px); box-shadow:0 .5rem 1rem rgba(0,0,0,.15); }
+    html{ scroll-behavior:smooth; }
+  </style>
+</head>
+<body>
+  
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html"><i class="bi bi-arrow-left-circle me-2"></i>Volver al Inicio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav" aria-controls="offcanvasNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#que-es">¿Qué es?</a></li>
+          <li class="nav-item"><a class="nav-link" href="#caracteristicas">Características</a></li>
+          <li class="nav-item"><a class="nav-link" href="#usos">Usos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#personas">Personas</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNav">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title"><i class="bi bi-image me-2"></i> MidJourney</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="list-group list-group-flush">
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#que-es" data-bs-dismiss="offcanvas">¿Qué es?</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#caracteristicas" data-bs-dismiss="offcanvas">Características</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#usos" data-bs-dismiss="offcanvas">Usos</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#personas" data-bs-dismiss="offcanvas">Personas</a>
+      </div>
+    </div>
+  </div>
+
+ 
+  <header class="hero py-4">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h1 class="h2 fw-bold mb-1">Mid<span class="brand-accent">Journey</span></h1>
+          <p class="mb-0">IA generativa de <strong>texto a imagen</strong> que transforma descripciones en visuales.</p>
+        </div>
+        <div class="col-lg-6 text-center text-lg-end">
+          <img src="img/midjourney.png" class="img-fluid rounded shadow" alt="Logo de MidJourney" style="max-height:120px; object-fit:contain" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5">
+
+    <section id="que-es" class="mb-5">
+      <h2 class="h4 mb-3"><i class="bi bi-question-circle me-2"></i> ¿Qué es MidJourney?</h2>
+      <p>
+        <strong>MidJourney</strong> es una herramienta de IA que genera imágenes a partir de descripciones escritas (<em>text‑to‑image</em>),
+        accesible principalmente mediante un bot en <strong>Discord</strong> usando comandos.
+      </p>
+    </section>
+
+    
+    <section id="caracteristicas" class="mb-5">
+      <h2 class="h4 mb-3"><i class="bi bi-stars me-2"></i> Características principales</h2>
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="accordion" id="accFeatures">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f1h">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="true" aria-controls="f1">
+                  Generación desde texto
+                </button>
+              </h2>
+              <div id="f1" class="accordion-collapse collapse show" aria-labelledby="f1h" data-bs-parent="#accFeatures">
+                <div class="accordion-body">
+                  Crea imágenes realistas o artísticas a partir de instrucciones breves.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f2h">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false" aria-controls="f2">
+                  Flexibilidad de estilo
+                </button>
+              </h2>
+              <div id="f2" class="accordion-collapse collapse" aria-labelledby="f2h" data-bs-parent="#accFeatures">
+                <div class="accordion-body">
+                  Admite múltiples estilos (realismo, ilustración, futurismo, fantasía, abstracto, etc.).
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f3h">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false" aria-controls="f3">
+                  Acceso mediante Discord
+                </button>
+              </h2>
+              <div id="f3" class="accordion-collapse collapse" aria-labelledby="f3h" data-bs-parent="#accFeatures">
+                <div class="accordion-body">
+                  Se usa con comandos del bot para generar, variar y escalar imágenes.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f4h">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false" aria-controls="f4">
+                  Evolución constante
+                </button>
+              </h2>
+              <div id="f4" class="accordion-collapse collapse" aria-labelledby="f4h" data-bs-parent="#accFeatures">
+                <div class="accordion-body">
+                  Mejoras frecuentes en calidad, consistencia y velocidad de generación.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="card h-100 border-0 bg-light">
+            <div class="card-body">
+              <h5 class="card-title mb-2"><i class="bi bi-gear-wide-connected me-2"></i> Casos típicos</h5>
+              <ul class="mb-0">
+                <li>Diseño gráfico e ilustración.</li>
+                <li>Publicidad y marketing.</li>
+                <li>Pre‑producción de cine/juegos (concept art).</li>
+                <li>Inspiración para artistas y creativos.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="usos" class="mb-5">
+      <h2 class="h4 mb-3"><i class="bi bi-grid-3x3-gap me-2"></i> Usos comunes</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+        <div class="col">
+          <div class="card h-100 hover-rise">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-palette me-2"></i>Diseño y arte</h5>
+              <p class="card-text">Portadas, ilustraciones y composiciones creativas.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 hover-rise">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-megaphone me-2"></i>Marketing</h5>
+              <p class="card-text">Conceptos visuales rápidos para campañas y prototipos.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 hover-rise">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-film me-2"></i>Entretenimiento</h5>
+              <p class="card-text">Concept art de personajes, escenarios y props.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 hover-rise">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-brightness-high me-2"></i>Inspiración</h5>
+              <p class="card-text">Exploración de estilos, paletas y variaciones visuales.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="personas" class="mb-5">
+      <h2 class="h4 mb-3"><i class="bi bi-people me-2"></i> Empresa y fundador</h2>
+      <div class="row g-4">
+        <div class="col-md-6 d-flex justify-content-center">
+          <div class="card h-100" style="max-width: 26rem;">
+            <img src="img/midjourney.png" class="card-img-top" alt="Logo de MidJourney" />
+            <div class="card-body">
+              <h5 class="card-title">MidJourney, Inc.</h5>
+              <p class="card-text mb-2">Laboratorio independiente enfocado en IA generativa de imágenes.</p>
+              <a href="https://www.midjourney.com/home" class="btn btn-primary" target="_blank" rel="noopener">Página oficial</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 d-flex justify-content-center">
+          <div class="card h-100" style="max-width: 26rem;">
+            <img src="img/david.webp" class="card-img-top" alt="Foto de David Holz" />
+            <div class="card-body">
+              <h5 class="card-title">David Holz</h5>
+              <p class="card-text mb-2">Fundador de MidJourney y cofundador de Leap Motion.</p>
+              <a href="https://aituts.com/david-holz/" class="btn btn-outline-primary" target="_blank" rel="noopener">Biografía</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <div class="d-flex justify-content-center">
+      <a href="index.html" class="btn btn-dark"><i class="bi bi-house me-1"></i> Regresar</a>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container small">
+      <p class="mb-0">Página informativa de <strong>MidJourney</strong> </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

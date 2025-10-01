@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="GitHub Copilot: qué es, características, usos y personas relacionadas. Página compacta con Bootstrap 5." />
+  <title>GitHub Copilot</title>
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    :root { --accent:#0df; }
+    .brand-accent{ color:var(--accent); }
+    .hero{ background: linear-gradient(180deg,#0a0f1e,#12192c); color:#eaf2ff; }
+    .hover-rise{ transition: transform .2s, box-shadow .2s; }
+    .hover-rise:hover{ transform: translateY(-2px); box-shadow:0 .5rem 1rem rgba(0,0,0,.15); }
+    .badge-accent { background: var(--accent); color:#031225; }
+    html{ scroll-behavior:smooth; }
+  </style>
+</head>
+<body>
+  
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html"><i class="bi bi-arrow-left-circle me-2"></i>Volver al Inicio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav" aria-controls="offcanvasNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#que-es">¿Qué es?</a></li>
+          <li class="nav-item"><a class="nav-link" href="#caracteristicas">Características</a></li>
+          <li class="nav-item"><a class="nav-link" href="#usos">Usos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#personas">Personas</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNav">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title"><i class="bi bi-code-square me-2"></i> GitHub Copilot</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="list-group list-group-flush">
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#que-es" data-bs-dismiss="offcanvas">¿Qué es?</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#caracteristicas" data-bs-dismiss="offcanvas">Características</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#usos" data-bs-dismiss="offcanvas">Usos</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#personas" data-bs-dismiss="offcanvas">Personas</a>
+      </div>
+    </div>
+  </div>
+
+ 
+  <header class="hero py-4">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h1 class="h2 fw-bold mb-1">GitHub <span class="brand-accent">Copilot</span></h1>
+          <p class="mb-0">Asistente de <strong>IA para programación</strong> que sugiere código en tiempo real.</p>
+        </div>
+        <div class="col-lg-6 text-center text-lg-end">
+          <img src="img/github.webp" class="img-fluid rounded shadow" alt="Logo de GitHub" style="max-height:120px; object-fit:contain" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5">
+  
+    <section id="que-es" class="mb-5">
+      <h2 class="h4 mb-3"><i class="bi bi-question-circle me-2"></i> ¿Qué es GitHub Copilot?</h2>
+      <p>
+        <strong>GitHub Copilot</strong> es un asistente de código creado por <strong>GitHub</strong> en colaboración con <strong>OpenAI</strong>,
+        pensado para acelerar el desarrollo sugiriendo líneas o bloques completos de código según el contexto.
+      </p>
+    </section>
+
+   
+    <section id="caracteristicas" class="mb-5">
+      <h2 class="h4 mb-3"><i class="bi bi-stars me-2"></i> Características principales</h2>
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="accordion" id="accFeatures">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f1h">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1" aria-expanded="true" aria-controls="f1">
+                  Autocompletado inteligente
+                </button>
+              </h2>
+              <div id="f1" class="accordion-collapse collapse show" aria-labelledby="f1h" data-bs-parent="#accFeatures">
+                <div class="accordion-body">
+                  Sugiere líneas o bloques de código en tiempo real mientras escribís.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f2h">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2" aria-expanded="false" aria-controls="f2">
+                  Soporte multilenguaje
+                </button>
+              </h2>
+              <div id="f2" class="accordion-collapse collapse" aria-labelledby="f2h" data-bs-parent="#accFeatures">
+                <div class="accordion-body">
+                  Funciona con lenguajes populares como Python, JavaScript, TypeScript, Java, C#, C++ y más.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f3h">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3" aria-expanded="false" aria-controls="f3">
+                  Contexto del proyecto
+                </button>
+              </h2>
+              <div id="f3" class="accordion-collapse collapse" aria-labelledby="f3h" data-bs-parent="#accFeatures">
+                <div class="accordion-body">
+                  Tiene en cuenta comentarios y el código cercano para adaptar las sugerencias.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="f4h">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f4" aria-expanded="false" aria-controls="f4">
+                  Integración en editores
+                </button>
+              </h2>
+              <div id="f4" class="accordion-collapse collapse" aria-labelledby="f4h" data-bs-parent="#accFeatures">
+                <div class="accordion-body">
+                  Extensiones para Visual Studio Code, Visual Studio, JetBrains y Neovim.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="card h-100 border-0 bg-light">
+            <div class="card-body">
+              <h5 class="card-title mb-2"><i class="bi bi-tools me-2"></i> Tecnologías y conceptos</h5>
+              <span class="badge badge-accent me-1 mb-1">Transformers</span>
+              <span class="badge text-bg-dark me-1 mb-1">Codex</span>
+              <span class="badge text-bg-secondary me-1 mb-1">PLN</span>
+              <span class="badge text-bg-info me-1 mb-1">Aprendizaje profundo</span>
+              <p class="small text-muted mt-3 mb-0">*Panel informativo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="usos" class="mb-5">
+      <h2 class="h4 mb-3"><i class="bi bi-grid-3x3-gap me-2"></i> Usos comunes</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+        <div class="col">
+          <div class="card h-100 hover-rise">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-lightning-charge me-2"></i>Acelerar desarrollo</h5>
+              <p class="card-text">Propuestas de código que reducen el tiempo de programación.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 hover-rise">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-journal-code me-2"></i>Aprendizaje</h5>
+              <p class="card-text">Ejemplos prácticos para comprender nuevas APIs o patrones.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 hover-rise">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-graph-up-arrow me-2"></i>Productividad</h5>
+              <p class="card-text">Te enfoca en la lógica mientras la IA sugiere lo repetitivo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 hover-rise">
+            <div class="card-body">
+              <h5 class="card-title"><i class="bi bi-bezier2 me-2"></i>Prototipado</h5>
+              <p class="card-text">Creación rápida de ideas y pruebas de concepto.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="personas" class="mb-5">
+      <h2 class="h4 mb-3"><i class="bi bi-people me-2"></i> Empresa y referentes</h2>
+      <div class="row g-4">
+        <div class="col-md-4 d-flex justify-content-center">
+          <div class="card h-100" style="max-width: 22rem;">
+            <img src="img/github.webp" class="card-img-top" alt="Logo de GitHub" />
+            <div class="card-body">
+              <h5 class="card-title">GitHub, Inc.</h5>
+              <p class="card-text">Subsidiaria de Microsoft, creadora de Copilot.</p>
+              <a href="https://github.com/" class="btn btn-primary" target="_blank" rel="noopener">Página oficial</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 d-flex justify-content-center">
+          <div class="card h-100" style="max-width: 22rem;">
+            <img src="img/thomas.webp" class="card-img-top" alt="Foto de Thomas Dohmke" />
+            <div class="card-body">
+              <h5 class="card-title">Thomas Dohmke</h5>
+              <p class="card-text">CEO de GitHub desde 2021.</p>
+              <a href="https://en.wikipedia.org/wiki/Thomas_Dohmke" class="btn btn-outline-primary" target="_blank" rel="noopener">Biografía</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 d-flex justify-content-center">
+          <div class="card h-100" style="max-width: 22rem;">
+            <img src="img/zaremba.webp" class="card-img-top" alt="Foto de Wojciech Zaremba" />
+            <div class="card-body">
+              <h5 class="card-title">Wojciech Zaremba</h5>
+              <p class="card-text">Cofundador de OpenAI; contribuciones clave a modelos de código.</p>
+              <a href="https://en.wikipedia.org/wiki/Wojciech_Zaremba" class="btn btn-outline-primary" target="_blank" rel="noopener">Biografía</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+ 
+    <div class="d-flex justify-content-center">
+      <a href="index.html" class="btn btn-dark"><i class="bi bi-house me-1"></i> Regresar</a>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container small">
+      <p class="mb-0">Página informativa de <strong>GitHub Copilot</strong> — Proyecto educativo</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

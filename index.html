@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Historia de la Inteligencia Artificial: hitos, líneas de tiempo, recursos y herramientas modernas (ChatGPT, Midjourney, Copilot)." />
+  <title>Historia de la Inteligencia Artificial</title>
+
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+  
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+   
+    .brand-accent { color: var(--accent); }
+    .hero {
+      background: radial-gradient(1200px 400px at 70% -10%, rgba(13, 110, 253, .25), transparent),
+                  linear-gradient(180deg, #0a0f1e 0%, #12192c 100%);
+      color: #eaf2ff;
+    }
+    .hero h1 { text-shadow: 0 4px 32px rgba(13,110,253,.65); }
+    .section-title .bi { opacity: .75; margin-right: .25rem; }
+    .timeline-dot { width: .75rem; height: .75rem; background: var(--accent); border-radius: 50%; display: inline-block; }
+    .sticky-toc { top: 5.5rem; }
+    .hover-rise { transition: transform .2s ease, box-shadow .2s ease; }
+    .hover-rise:hover { transform: translateY(-2px); box-shadow: 0 0.5rem 1rem rgba(0,0,0,.15); }
+    .bg-gradient-dark { background: linear-gradient(180deg, #0c1424, #0a0f1e); }
+    footer a { color: #b8d4ff; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav" data-bs-smooth-scroll="true" tabindex="0">
+ 
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="#inicio">
+        <i class="bi bi-cpu me-2 brand-accent"></i>
+        <span>Inteligencia Artificial</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav" aria-controls="offcanvasNav" aria-label="Abrir navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#inicios">Inicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#investigacion">Décadas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#actualidad">Actualidad</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Herramientas</a>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="seccion1.html"><i class="bi bi-chat-dots me-2"></i>ChatGPT</a></li>
+              <li><a class="dropdown-item" href="seccion2.html"><i class="bi bi-image me-2"></i>Midjourney</a></li>
+              <li><a class="dropdown-item" href="seccion3.html"><i class="bi bi-code-square me-2"></i>Copilot</a></li>
+            </ul>
+          </li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn btn-outline-info btn-sm" href="#recursos"><i class="bi bi-bookmark me-1"></i>Recursos</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasNav" aria-labelledby="offcanvasNavLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasNavLabel"><i class="bi bi-cpu me-2"></i> IA</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="list-group list-group-flush">
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#inicios" data-bs-dismiss="offcanvas">Inicios</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#investigacion" data-bs-dismiss="offcanvas">Décadas</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#actualidad" data-bs-dismiss="offcanvas">Actualidad</a>
+        <a class="list-group-item list-group-item-action bg-transparent text-white" href="#recursos" data-bs-dismiss="offcanvas">Recursos</a>
+        <div class="mt-3">
+          <a class="btn btn-outline-info w-100 mb-2" href="seccion1.html">ChatGPT</a>
+          <a class="btn btn-outline-info w-100 mb-2" href="seccion2.html">Midjourney</a>
+          <a class="btn btn-outline-info w-100" href="seccion3.html">Copilot</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header id="inicio" class="hero py-5 py-lg-6">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <h1 class="display-5 fw-bold mb-3">Historia de la <span class="brand-accent">Inteligencia Artificial</span></h1>
+          
+          <div class="d-flex gap-2">
+            <a class="btn btn-info" href="#inicios"><i class="bi bi-calendar3 me-1"></i> Empezar por los inicios</a>
+            
+          </div>
+        </div>
+        <div class="col-lg-5 text-center">
+          <img src="img/actualidad.webp" class="img-fluid rounded shadow" alt="Ilustración de IA moderna" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <div class="row g-4">
+    
+      <aside class="col-lg-3 d-none d-lg-block">
+        <div class="position-sticky sticky-toc">
+          <div class="card bg-light border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title mb-3"><i class="bi bi-list-ul me-2"></i>Contenido</h5>
+              <nav class="nav flex-column small">
+                <a class="nav-link" href="#inicios">1. Inicios</a>
+                <a class="nav-link" href="#investigacion">2. Décadas de investigación</a>
+                <a class="nav-link" href="#actualidad">3. IA en la actualidad</a>
+                <a class="nav-link" href="#recursos">4. Recursos</a>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+  
+      <section class="col-lg-9">
+      
+        <section id="inicios" class="mb-5">
+          <h2 class="section-title h3 mb-3"><i class="bi bi-flag"></i> Los inicios de la IA</h2>
+          <div class="row g-4 align-items-center">
+            <div class="col-md-7">
+              <p>
+                La Inteligencia Artificial se formaliza en los <strong>años 50</strong>. Hitos clave:
+              </p>
+              <ul class="list-group list-group-flush mb-3">
+                <li class="list-group-item">1950 – <strong>Alan Turing</strong> plantea “¿Pueden las máquinas pensar?” y el <em>Test de Turing</em>.</li>
+                <li class="list-group-item">1956 – <strong>Conferencia de Dartmouth</strong>: nace formalmente la IA (McCarthy, Minsky, Newell, Simon).</li>
+                <li class="list-group-item">Primeros programas</strong>: ajedrez, demostración de teoremas y resolución de problemas.</li>
+                <li class="list-group-item">Años 60 – <strong>Sistemas expertos</strong> tempranos en dominios específicos.</li>
+              </ul>
+              <div class="alert alert-info mb-3" role="alert">
+                <i class="bi bi-lightbulb me-2"></i>
+                Esta etapa fue mayormente teórica y experimental, pero sentó las bases de la IA moderna.
+              </div>
+            </div>
+            <div class="col-md-5 text-center">
+              <figure class="figure">
+                <img src="img/inicios.jpg" class="figure-img img-fluid rounded hover-rise" alt="Primeros hitos de la IA" width="800" height="250" loading="lazy" />
+                <figcaption class="figure-caption">Primeros hitos y conceptos fundacionales.</figcaption>
+              </figure>
+            </div>
+          </div>
+
+        
+          <div class="card mt-3">
+            <div class="card-header bg-white"><strong>Línea de tiempo</strong></div>
+            <div class="card-body">
+              <div class="row row-cols-1 row-cols-md-4 g-3">
+                <div class="col"><div class="p-3 bg-light rounded text-center h-100"><span class="timeline-dot"></span><div class="small mt-2">1950<br><strong>Turing</strong></div></div></div>
+                <div class="col"><div class="p-3 bg-light rounded text-center h-100"><span class="timeline-dot"></span><div class="small mt-2">1956<br><strong>Dartmouth</strong></div></div></div>
+                <div class="col"><div class="p-3 bg-light rounded text-center h-100"><span class="timeline-dot"></span><div class="small mt-2">1960s<br><strong>Expertos</strong></div></div></div>
+                <div class="col"><div class="p-3 bg-light rounded text-center h-100"><span class="timeline-dot"></span><div class="small mt-2">1970s<br><strong>IA simbólica</strong></div></div></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      
+        <section id="investigacion" class="mb-5">
+          <h2 class="section-title h3 mb-3"><i class="bi bi-hourglass-split"></i> Décadas de investigación</h2>
+          <div class="row g-4 align-items-center">
+            <div class="col-md-6">
+              <img src="img/investigancion.webp" class="img-fluid rounded shadow" alt="Etapas de investigación en IA" width="400" height="250" loading="lazy" />
+            </div>
+            <div class="col-md-6">
+              <div class="accordion" id="accordionDecadas">
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="h70">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#c70" aria-expanded="true" aria-controls="c70">Años 70 y 80 – Invierno(s) de la IA</button>
+                  </h2>
+                  <div id="c70" class="accordion-collapse collapse show" aria-labelledby="h70" data-bs-parent="#accordionDecadas">
+                    <div class="accordion-body">
+                      Menor financiación por límites computacionales y de datos; expectativas no cumplidas frenan investigación.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="h80">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c80" aria-expanded="false" aria-controls="c80">Década de 1980 – Sistemas expertos</button>
+                  </h2>
+                  <div id="c80" class="accordion-collapse collapse" aria-labelledby="h80" data-bs-parent="#accordionDecadas">
+                    <div class="accordion-body">
+                      Programas que imitan razonamiento humano en dominios concretos; útiles pero costosos de mantener.
+                    </div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="h90">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#c90" aria-expanded="false" aria-controls="c90">Década de 1990 – Regreso de las RNAs</button>
+                  </h2>
+                  <div id="c90" class="accordion-collapse collapse" aria-labelledby="h90" data-bs-parent="#accordionDecadas">
+                    <div class="accordion-body">
+                      Mejora del hardware y nuevas técnicas reactivan el campo. 1997: <em>Deep Blue</em> vence a Garry Kasparov.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        
+        <section id="actualidad" class="mb-5">
+          <h2 class="section-title h3 mb-3"><i class="bi bi-stars"></i> IA en la actualidad</h2>
+          <p>
+            En el siglo XXI, la IA se dispara por <strong>mayor cómputo</strong>, <strong>Big Data</strong> y avances en <strong>aprendizaje profundo</strong>.
+          </p>
+          <div class="row row-cols-1 row-cols-md-2 row-cols-xl-4 g-4">
+            <div class="col">
+              <div class="card h-100 hover-rise">
+                <div class="card-body">
+                  <h5 class="card-title"><i class="bi bi-heart-pulse me-2"></i>Medicina</h5>
+                  <p class="card-text">Diagnóstico asistido, análisis de imágenes médicas y descubrimiento de fármacos.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 hover-rise">
+                <div class="card-body">
+                  <h5 class="card-title"><i class="bi bi-building-gear me-2"></i>Industria</h5>
+                  <p class="card-text">Optimización de procesos, logística y atención mediante chatbots y RPA.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 hover-rise">
+                <div class="card-body">
+                  <h5 class="card-title"><i class="bi bi-mortarboard me-2"></i>Educación</h5>
+                  <p class="card-text">Aprendizaje personalizado y tutores inteligentes para diferentes niveles.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col">
+              <div class="card h-100 hover-rise">
+                <div class="card-body">
+                  <h5 class="card-title"><i class="bi bi-brush me-2"></i>Arte y creatividad</h5>
+                  <p class="card-text">Modelos generativos de texto, imagen y código (ChatGPT, Midjourney, Copilot).</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="mt-4">
+            <div id="toolsCarousel" class="carousel slide" data-bs-ride="carousel">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#toolsCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#toolsCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#toolsCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+              </div>
+              <div class="carousel-inner rounded shadow overflow-hidden">
+                <div class="carousel-item active">
+                  <img src="img/actualidad.webp" class="d-block w-100" alt="IA moderna" loading="lazy" height="400" style="object-fit: cover" />
+                  <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-3">
+                    <h5>Modelos de lenguaje</h5>
+                    <p>Asistentes conversacionales para redacción, estudio y productividad.</p>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img src="img/inicios.jpg" class="d-block w-100" alt="Historia de la IA" loading="lazy" height="400" style="object-fit: cover" />
+                  <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-3">
+                    <h5>Generación de imágenes</h5>
+                    <p>Creatividad asistida: arte, diseño y prototipado visual.</p>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img src="img/investigancion.webp" class="d-block w-100" alt="Investigación IA" loading="lazy" height="400" style="object-fit: cover" />
+                  <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded-3 p-3">
+                    <h5>Asistentes de código</h5>
+                    <p>Copilotos de desarrollo para acelerar y mejorar la programación.</p>
+                  </div>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#toolsCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#toolsCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+       
+        <section id="recursos" class="mb-5">
+          <h2 class="section-title h3 mb-3"><i class="bi bi-journal-text"></i> Recursos y hitos</h2>
+          <div class="table-responsive">
+            <table class="table table-striped align-middle">
+              <thead class="table-dark">
+                <tr>
+                  <th>Año</th>
+                  <th>Hito</th>
+                  <th>Descripción</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1950</td>
+                  <td>Alan Turing</td>
+                  <td>Pregunta fundacional y Test de Turing para evaluar inteligencia de máquinas.</td>
+                </tr>
+                <tr>
+                  <td>1956</td>
+                  <td>Conferencia de Dartmouth</td>
+                  <td>Nacimiento formal del campo; objetivos y primeros grupos de investigación.</td>
+                </tr>
+                <tr>
+                  <td>1980s</td>
+                  <td>Sistemas expertos</td>
+                  <td>Aplicaciones específicas con reglas; valiosas pero costosas de mantener.</td>
+                </tr>
+                <tr>
+                  <td>1997</td>
+                  <td>Deep Blue vs. Kasparov</td>
+                  <td>Hito mediático que evidenció el potencial del cómputo especializado.</td>
+                </tr>
+                <tr>
+                  <td>2010s-</td>
+                  <td>Deep Learning</td>
+                  <td>Despegue de RN profundas impulsado por GPU y grandes datasets.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          
+          <div class="row g-4 mt-3">
+            <div class="col-lg-7">
+              <div class="accordion" id="faq">
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="fq1">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#fq1c" aria-expanded="true" aria-controls="fq1c">
+                      ¿Qué necesito para empezar a aprender IA?
+                    </button>
+                  </h2>
+                  <div id="fq1c" class="accordion-collapse collapse show" aria-labelledby="fq1" data-bs-parent="#faq">
+                    <div class="accordion-body">
+                      Bases de programación (Python), álgebra lineal y probabilidad; luego librerías como NumPy, pandas y frameworks como PyTorch o TensorFlow.
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="card bg-gradient-dark text-white h-100">
+                <div class="card-body">
+                  <h5 class="card-title"><i class="bi bi-lightning-charge me-2"></i> Accesos rápidos</h5>
+                  <p class="card-text"> Algunos ejemplos.</p>
+                  <div class="d-grid gap-2">
+                    <a class="btn btn-info" href="seccion1.html">Abrir guía de ChatGPT</a>
+                    <a class="btn btn-outline-info" href="seccion2.html">Explorar Midjourney</a>
+                    <a class="btn btn-outline-info" href="seccion3.html">Ver Copilot</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        
+      </section>
+    </div>
+  </main>
+
+  
+  
+  </div>
+
+ 
+  <footer class="bg-dark text-white text-center py-4 mt-5">
+    <div class="container small">
+      <p class="mb-1">&copy; Alumno: <strong>Tomas Di Virgilio</strong> &mdash; Profesora: <strong>Jacquelina Lingua</strong></p>
+      
+      <div class="d-flex justify-content-center gap-3">
+        <a href="#inicio" class="link-light"><i class="bi bi-arrow-up"></i> Arriba</a>
+        <a href="seccion1.html" class="link-light">ChatGPT</a>
+        <a href="seccion2.html" class="link-light">Midjourney</a>
+        <a href="seccion3.html" class="link-light">Copilot</a>
+      </div>
+    </div>
+  </footer>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    
+    const dataSpyList = document.querySelectorAll('[data-bs-spy="scroll"]')
+    dataSpyList.forEach(spyEl => bootstrap.ScrollSpy.getOrCreateInstance(spyEl))
+  </script>
+</body>
+</html>
